@@ -11,7 +11,7 @@ public class TemperatureLab {
         final double ABSOLUTE_ZERO = -273.15;
 
         /* 
-        Conversione da Celsiu a Fahrenheit
+        Conversione da Celsius a Fahrenheit
             F = C * 9.0 / 5 + 32
         Conversione da Celsius a Kelvin
             K = C + 273.15
